@@ -1,4 +1,4 @@
-# D&D 5e Notion Worker
+# Star Wars FFG Foundry Notion Worker
 
 A [Notion worker](https://developers.notion.com/docs/workers) that gives your Notion agents access to your FoundryVTT v13 or above running the FFG Star Wars system. Ask your agent about items, actors, or journals! All doing live retrievals from your Foundry world.
 
